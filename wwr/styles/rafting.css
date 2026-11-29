@@ -223,3 +223,134 @@ footer p {
     font-weight: bold;
     color: var(--primary-color);
 }
+
+/* CONTACT PAGE */
+
+/* Contact information and map layout */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 1rem;
+}
+
+.contact-info,
+.map {
+    padding: 1rem;
+}
+
+.map iframe {
+    width: 100%;
+    max-width: 100%;
+    border: none;
+}
+
+/* Employee section */
+.employees {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    text-align: center;
+    padding: 1rem;
+}
+
+.employees h2 {
+    grid-column: 1 / -1;
+}
+
+.employees figure {
+    margin: 0;
+    width: 100%;
+}
+
+.employees img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.employees figcaption {
+    padding: 0.5rem;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 600px) {
+    .employees {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Contact form */
+.contact-form {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form label {
+    font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 0.7rem;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+.contact-form fieldset {
+    padding: 1rem;
+    border: 1px solid #777;
+}
+
+.contact-form fieldset label {
+    display: block;
+    margin: 0.5rem 0;
+    font-weight: normal;
+}
+
+.contact-form input[type="radio"],
+.contact-form input[type="checkbox"] {
+    margin-right: 0.5rem;
+}
+
+.contact-form button {
+    padding: 0.8rem;
+    background-color: #174f43;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #0b382f;
+}
+
+/* Responsive layout for smaller screens */
+@media screen and (max-width: 600px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .employees figure {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .contact-form {
+        margin: 1rem;
+    }
+}
